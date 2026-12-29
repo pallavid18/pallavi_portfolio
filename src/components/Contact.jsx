@@ -187,7 +187,7 @@ export default function Contact() {
               </button>
             </div>
 
-            {submitted ? (
+            {/* {submitted ? (
               <p className="success" role="status">
                 Message validated. Since this static site has no backend server, please also email{" "}
                 <a href={`mailto:${profile.email}`} style={{ textDecoration: "underline" }}>
@@ -200,7 +200,7 @@ export default function Contact() {
                 Frontend validation active; actual form delivery requires a configured email/backend
                 service.
               </p>
-            )}
+            )} */}
           </form>
         </motion.div>
       </div>
