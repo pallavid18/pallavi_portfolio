@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pallavi Dhope">
+  <rect width="64" height="64" rx="14" fill="#100B1B"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#35204D" stroke-width="1.5"/>
+  <path d="M10 14h8M10 14v8M54 50h-8M54 50v-8" stroke="#E9BFA8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="600" fill="#F5EFFA">PD</text>
+</svg>
